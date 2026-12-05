@@ -1,3 +1,4 @@
+
 body {
     background-color: #fce4ec;
     font-family: Arial, sans-serif;
@@ -7,6 +8,16 @@ body {
 
 h1 {
     color: #d81b60;
+    animation: titleMove 2s infinite alternate;
+}
+
+@keyframes titleMove {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.1);
+    }
 }
 
 p {
@@ -20,24 +31,14 @@ img {
     object-fit: cover;
     border-radius: 15px;
     margin: 10px;
-}
-h1 {
-    animation: titleMove 2s infinite alternate;
-}
-
-@keyframes titleMove {
-    from {
-        transform: scale(1);
-    }
-    to {
-        transform: scale(1.1);
-    }
-}
-
-img {
     box-shadow: 0 5px 15px rgba(0,0,0,0.2);
     transition: 0.3s;
 }
+
+img:hover {
+    transform: scale(1.05);
+}
+
 nav {
     background: #d81b60;
     padding: 15px;
@@ -50,6 +51,7 @@ nav a {
     margin: 15px;
     font-weight: bold;
 }
+
 .dark-mode {
     background-color: #222;
     color: white;
@@ -61,8 +63,4 @@ nav a {
 
 .dark-mode nav {
     background-color: #444;
-}
-
-img:hover {
-    transform: scale(1.05);
 }
