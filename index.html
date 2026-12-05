@@ -18,6 +18,8 @@
         <a href="contact.html">Aloqa</a>
     </nav>
 
+    <br>
+
     <button onclick="alert('Thank you for visiting!')">
         Click Me!
     </button>
@@ -37,6 +39,9 @@
     <h2>Xush kelibsiz!</h2>
     <p>Bu mening birinchi veb-loyiham.</p>
 
+    <h3>🕒 Jonli soat va sana</h3>
+    <p id="clock"></p>
+
     <img src="1.1.jpg" width="300">
     <img src="1.2.jpg" width="300">
     <img src="1.3.jpg" width="300">
@@ -48,6 +53,17 @@
     </button>
 </main>
 
+<script>
+function updateClock() {
+    document.getElementById("clock").innerHTML =
+        new Date().toLocaleString();
+}
+
+setInterval(updateClock, 1000);
+updateClock();
+</script>
+
 <script src="script.js"></script>
+
 </body>
 </html>
