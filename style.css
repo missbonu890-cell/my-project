@@ -21,6 +21,18 @@ img {
     border-radius: 15px;
     margin: 10px;
 }
+h1 {
+    animation: titleMove 2s infinite alternate;
+}
+
+@keyframes titleMove {
+    from {
+        transform: scale(1);
+    }
+    to {
+        transform: scale(1.1);
+    }
+}
 
 img {
     box-shadow: 0 5px 15px rgba(0,0,0,0.2);
