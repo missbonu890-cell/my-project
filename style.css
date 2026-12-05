@@ -38,6 +38,18 @@ nav a {
     margin: 15px;
     font-weight: bold;
 }
+.dark-mode {
+    background-color: #222;
+    color: white;
+}
+
+.dark-mode h1 {
+    color: pink;
+}
+
+.dark-mode nav {
+    background-color: #444;
+}
 
 img:hover {
     transform: scale(1.05);
