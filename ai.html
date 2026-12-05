@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🤖 AI Chat</h1>
+    <nav>
+        <a href="index.html">Bosh sahifa</a>
+        <a href="about.html">Biz haqimizda</a>
+        <a href="contact.html">Aloqa</a>
+    </nav>
+</header>
+
+<main>
+    <h2>AI bilan suhbat</h2>
+
+    <div id="chat">
+        <p>🤖 Salom! Men AI yordamchiman. Menga yoz!</p>
+    </div>
+
+    <input type="text" id="message" placeholder="Xabar yoz...">
+
+    <button onclick="sendMessage()">Yuborish</button>
+</main>
+
+<script>
+function sendMessage() {
+    let input = document.getElementById("message");
+    let chat = document.getElementById("chat");
+
+    if (input.value.trim() === "") return;
+
+    let message = document.createElement("p");
+    message.textContent = "Siz: " + input.value;
+    chat.appendChild(message);
+
+    input.value = "";
+}
+</script>
+
+</body>
+</html>
